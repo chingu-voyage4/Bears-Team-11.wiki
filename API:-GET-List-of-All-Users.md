@@ -1,5 +1,5 @@
-**Method: **GET
-**Endpoint:** /api/users
+* **Method:** GET
+* **Endpoint:** /api/users
 
 ```
 {
