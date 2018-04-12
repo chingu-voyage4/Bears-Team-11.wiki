@@ -1,3 +1,6 @@
+**Method: **GET
+**Endpoint:** /api/users
+
 ```
 {
     "users": [
